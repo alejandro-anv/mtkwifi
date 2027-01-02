@@ -6,7 +6,7 @@ Está pensado para redes con **CAPsMAN de RouterOS 7** (paquete `wifi`): un rout
 
 Es **un único fichero Python** que solo usa la biblioteca estándar. Si PyQt6 está instalado y hay entorno gráfico, abre una ventana con estilo **LCARS** (la interfaz de los ordenadores de *Star Trek*); si no, saca una tabla en la terminal.
 
-![Ventana principal](docs/ventana.png)
+![Ventana principal](docs/ventana-lcars.png)
 
 > Las capturas se han hecho con `--demo`, una red inventada.
 
