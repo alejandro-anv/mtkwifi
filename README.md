@@ -37,7 +37,7 @@ Es **un único fichero Python** que solo usa la biblioteca estándar. Si PyQt6 e
 
 <p align="center">
   <img src="docs/ventana-menu.png" alt="Filtrado por punto de acceso, con el menú contextual" width="58%">
-  <img src="docs/editar-nombre.png" alt="Editar el nombre de un dispositivo" width="38%">
+  <img src="docs/editar-nombre-lcars.png" alt="Editar el nombre de un dispositivo" width="38%">
 </p>
 
 ## Requisitos
