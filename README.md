@@ -4,7 +4,7 @@ Muestra **todos los dispositivos de una red MikroTik**: los conectados por WiFi,
 
 Está pensado para redes con **CAPsMAN de RouterOS 7** (paquete `wifi`): un router hace de *manager* y varios puntos de acceso cableados (CAP) emiten el mismo SSID. También lee el paquete `wireless` clásico, por ejemplo una red IoT que emita el propio router.
 
-Es **un único fichero Python** que solo usa la biblioteca estándar. Si PyQt6 está instalado y hay entorno gráfico, abre una ventana; si no, saca una tabla en la terminal.
+Es **un único fichero Python** que solo usa la biblioteca estándar. Si PyQt6 está instalado y hay entorno gráfico, abre una ventana con estilo **LCARS** (la interfaz de los ordenadores de *Star Trek*); si no, saca una tabla en la terminal.
 
 ![Ventana principal](docs/ventana.png)
 
@@ -26,7 +26,7 @@ Es **un único fichero Python** que solo usa la biblioteca estándar. Si PyQt6 e
 
 ## Funciones
 
-- **Ventana** con buscador, filtro por equipo, casilla para ocultar los dispositivos por cable y auto-refresco. Las columnas se pueden ordenar, redimensionar y mover; el programa recuerda su disposición.
+- **Ventana LCARS**: marco con codos, columna lateral de botones de color con sus atajos y resumen en píldoras. Tiene buscador, filtro por equipo, botón para ocultar los dispositivos por cable y auto-refresco. Las columnas se pueden ordenar, redimensionar y mover; el programa recuerda su disposición.
 - **Editar nombres** con doble clic en la columna Nombre o F2. El nombre se guarda en local y, si el lease DHCP es estático, también como comentario del lease en el router. Un lease dinámico se puede convertir en reserva estática desde el mismo diálogo.
 - **Desconectar** un cliente WiFi (Supr) para forzarlo a elegir de nuevo punto de acceso. Útil con dispositivos que se quedan «pegados» a un AP lejano.
 - **Ping** (Ctrl+P) y **nmap rápido** (Ctrl+M) sobre el dispositivo seleccionado, con la salida en directo.
@@ -36,8 +36,8 @@ Es **un único fichero Python** que solo usa la biblioteca estándar. Si PyQt6 e
 ![Modo texto](docs/modo-texto.png)
 
 <p align="center">
-  <img src="docs/ventana-oscura.png" alt="Tema oscuro, filtrado por punto de acceso" width="49%">
-  <img src="docs/editar-nombre.png" alt="Editar el nombre de un dispositivo" width="40%">
+  <img src="docs/ventana-menu.png" alt="Filtrado por punto de acceso, con el menú contextual" width="58%">
+  <img src="docs/editar-nombre.png" alt="Editar el nombre de un dispositivo" width="38%">
 </p>
 
 ## Requisitos
@@ -150,3 +150,5 @@ Todo se consulta por la API de RouterOS (implementada en el propio programa, sin
 ## Licencia
 
 [GPL-3.0](LICENSE)
+
+La interfaz usa la fuente [Antonio](https://github.com/googlefonts/antonioFont) (SIL Open Font License 1.1), incrustada en el programa junto con el texto de su licencia.
